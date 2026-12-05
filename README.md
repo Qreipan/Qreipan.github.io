@@ -6,10 +6,10 @@
 
 ```bash
 npm install                      # 首次
-powershell -ExecutionPolicy Bypass -File tools/dev.ps1       # 本地预览 → http://localhost:4000/blog/
+powershell -ExecutionPolicy Bypass -File tools/dev.ps1       # 本地预览 → http://localhost:4000/
 ```
 
-> 预览地址带 `/blog/` 后缀，因为 `_config.yml` 的 `url` 带这个路径。仓库名为 `用户名.github.io` 时去掉后缀即可。
+> 预览路径由 `_config.yml` 的 `url` 决定：本站是 `https://qreipan.github.io`，根路径为 `/`。若以后改成 `用户名.github.io/blog` 这类带后缀的地址，预览路径也要相应带上 `/blog/`。
 
 ## 常用命令
 

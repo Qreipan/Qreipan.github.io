@@ -3,7 +3,7 @@ title: 关于
 date: 2026-12-05 10:00:00
 ---
 
-你好，我是 **Your Name**。
+你好，我是 **Pkazusa**。
 
 这里是我的个人博客，用来存放技术笔记、读书摘录和一些还没想清楚的想法。
 
@@ -21,5 +21,5 @@ date: 2026-12-05 10:00:00
 
 ## 联系我
 
-- GitHub：[@YOURNAME](https://github.com/YOURNAME)
-- 邮箱：you@example.com
+- GitHub：[@Qreipan](https://github.com/Qreipan)
+- 邮箱：待补充

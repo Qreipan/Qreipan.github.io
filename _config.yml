@@ -9,14 +9,14 @@ title: 我的博客
 subtitle: '记录技术、生活与思考'
 description: '一个普通人的数字花园'
 keywords:
-author: Your Name
+author: Pkazusa
 language: zh-CN
 timezone: 'Asia/Shanghai'
 
 # ---------- 网址 ----------
-# 【上线前必改】把 YOURNAME 换成你的 GitHub 用户名。
-# 如果是 <用户名>.github.io 仓库，路径改为 https://YOURNAME.github.io
-url: https://YOURNAME.github.io/blog
+# 本站为 GitHub Pages 用户站（仓库 qreipan.github.io），因此根路径为 /。
+# 若改用 blog 这类项目仓库，地址要写成 https://你的用户名.github.io/blog
+url: https://qreipan.github.io
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
