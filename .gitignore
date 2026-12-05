@@ -6,3 +6,4 @@ db.json
 .npm-cache/
 .DS_Store
 Thumbs.db
+.tmp/
