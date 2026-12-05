@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "blog: dev",
+      "detail": "启动本地预览 http://localhost:4000/",
+      "type": "shell",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ./tools/dev.ps1",
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "blog: build",
+      "detail": "生成静态文件到 public/",
+      "type": "shell",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ./tools/build.ps1",
+      "problemMatcher": []
+    },
+    {
+      "label": "blog: publish",
+      "detail": "构建并推送到 GitHub，触发自动部署",
+      "type": "shell",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ./tools/publish.ps1",
+      "problemMatcher": []
+    }
+  ]
+}
