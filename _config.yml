@@ -1,0 +1,94 @@
+# ==========================================================
+# Hexo 站点配置
+# 完整文档: https://hexo.io/docs/configuration
+# 注意: 修改后需重启 hexo server 才生效
+# ==========================================================
+
+# ---------- 站点 ----------
+title: 我的博客
+subtitle: '记录技术、生活与思考'
+description: '一个普通人的数字花园'
+keywords:
+author: Your Name
+language: zh-CN
+timezone: 'Asia/Shanghai'
+
+# ---------- 网址 ----------
+# 【上线前必改】把 YOURNAME 换成你的 GitHub 用户名。
+# 如果是 <用户名>.github.io 仓库，路径改为 https://YOURNAME.github.io
+url: https://YOURNAME.github.io/blog
+permalink: :year/:month/:day/:title/
+permalink_defaults:
+pretty_urls:
+  trailing_index: false
+  trailing_html: false
+
+# ---------- 目录 ----------
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+
+# ---------- 写作 ----------
+new_post_name: :year-:month-:day-:title.md
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: true
+relative_link: false
+future: true
+
+# ---------- 代码高亮 ----------
+syntax_highlighter: highlight.js
+highlight:
+  line_number: true
+  auto_detect: false
+  tab_replace: '  '
+  wrap: true
+  hljs: false
+prismjs:
+  preprocess: true
+  line_number: true
+  tab_replace: '  '
+
+# ---------- 首页分页 ----------
+index_generator:
+  path: ''
+  per_page: 8
+  order_by: -date
+
+per_page: 8
+pagination_dir: page
+
+# ---------- 包含/排除 ----------
+include:
+exclude:
+ignore:
+
+# ---------- 主题 ----------
+# Fluid 主题，主题细节配置见 _config.fluid.yml
+theme: fluid
+
+# ---------- 搜索 ----------
+# Fluid 的本地搜索依赖 hexo-generator-searchdb
+search:
+  path: search.xml
+  field: post
+  content: true
+  format: html
+
+# ---------- 部署 ----------
+# 本项目使用 GitHub Actions 自动发布到 GitHub Pages，
+# 因此这里留空；如需本地手动推送，取消下面注释并
+# 安装 hexo-deployer-git 后执行 npm run deploy。
+deploy:
+  type: ''
