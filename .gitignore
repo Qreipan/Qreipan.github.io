@@ -7,3 +7,6 @@ db.json
 .DS_Store
 Thumbs.db
 .tmp/
+.git-credentials
+password.txt
+*.token

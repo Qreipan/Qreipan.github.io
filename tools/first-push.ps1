@@ -73,6 +73,7 @@ if (-not $pushOk) {
     }
     $bstr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($sec)
     $token = [Runtime.InteropServices.Marshal]::PtrToStringBSTR($bstr)
+    $token = $token.Trim()
     [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($bstr)
 
     $askpass = Join-Path $tmp 'askpass.cmd'
